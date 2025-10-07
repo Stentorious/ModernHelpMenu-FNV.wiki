@@ -129,7 +129,7 @@ Example: You want to translate your mod's help menu:
 "entries": {
 	"0": {
 		"title": "$PageTitle",
-		"text": "$PageDescription$"
+		"text": "$PageDescription"
 	}
 }
 ```
@@ -165,7 +165,7 @@ To ensure your Modern Help Menu JSON is valid and works as expected, keep the fo
 
 ## Complete Minimal Example
 
-Here is a complete example of a minimal, valid JSON file for a single help menu page. This demonstrates how the metadata, requirements, and a single help page using strings are structured together.
+Here is a complete example of a minimal, valid JSON file for a single help menu page. This demonstrates how the metadata, requirements, and a single help page using custom strings are structured together.
 
 ```json
 {
