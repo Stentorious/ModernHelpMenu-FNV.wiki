@@ -109,7 +109,7 @@ Set page name and description from a `Message` type form.
 ```
 #### Custom Text
 
-Set page name and description from custom text strings.
+Display page name and description from custom text strings.
 
 * `"title"` Title string.
 * `"text"`: Description string.
@@ -143,10 +143,10 @@ Display an injected XML file instead of a traditional help page description.
 
 > **⚠️ Important:** Your mod must require [SUP NVSE](https://www.nexusmods.com/newvegas/mods/73160) for `Pastebin` type pages to display in the help menu.
 
-Display an string from a [Pastebin.com](Pastebin.com) paste as the help page description.
+Display a string from a [Pastebin.com](Pastebin.com) paste as the help page description.
 
 * `"title"` Title string.
-* `"pastebin"`: [Pastebin.com](Pastebin.com) paste ID.
+* `"pastebin"`: Pastebin ID.
 * `"pastebinXbox"`: (Optional) Overrides the `"pastebin"` element when using a controller.
 
 ```json
