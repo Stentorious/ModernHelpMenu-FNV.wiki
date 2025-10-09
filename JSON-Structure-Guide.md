@@ -88,29 +88,74 @@ Category objects can include the following key-value pairs:
 
 Inside each category object, the `"pages"` map lists all the individual help menu pages for that category. These are sorted by string integer keys ("0", "1", "2", etc.). These integer keys have a minimum value of "0".
 
-Pages can be generated from vanilla `Message` forms or a variety of custom page types. See [Page Objects](#page-objects) below for examples of all supported page types.
+See [Page Objects](#page-objects) below for examples of all supported page types.
 
 ### Page Objects
 
-`Message` form page objects can include the following key-value pairs:
+Page Objects define which type of help page to display:
 
-| Key Name | String Type | Required | Description |
-| - | - | :-: | - |
-| `"message"` | EditorID | ✅ | Set page name and description from a Message type form. |
-| `"messageXbox"` | EditorID | ❌ | Set page name and description from a Message type form. |
+#### Message Form
 
-Custom page objects can include the following key-value pairs:
+Set page name and description from a `Message` type form.
 
-| Key Name | String Type | Required | Description |
-| - | - | :-: | - |
-| `"title"` | Custom | ✅ | Set page title from custom text string. |
-| `"text"` | Custom | ◧ | Set page description from custom text string. |
-| `"textXbox"` | Custom | ❌ | Set page description from custom text string. |
-| `"xml"` | Filepath | ◧ | Displays custom XML elements as page.  |
-| `"xmlXbox"` | Filepath | ❌ | Inject custom XML elements as page.  |
-| `"pastebin"` | Pastebin Key | ◧ | Set page description from Pastebin.com string. |
-| `"pastebinXbox"` | Pastebin Key | ❌ | Set page description from Pastebin.com string. |
+* `"message"` Baseform of the message. (Editor ID String)
+* `"messageXbox"`: (Optional) Overrides the `"message"` element when using a controller.
 
+```json
+{
+	"message": "HelpGeneral",
+	"messageXbox": "HelpGeneralXbox"
+}
+```
+#### Custom Text
+
+Set page name and description from custom text strings.
+
+* `"title"` Title string.
+* `"text"`: Description string.
+* `"textXbox"`: (Optional) Overrides the `"text"` element when using a controller.
+
+```json
+{
+	"title": "Custom Text",
+	"text": "Custom page description.",
+	"textXbox": "Custom page description displayed for controller users."
+}
+```
+
+#### Custom XML
+
+Display an injected XML file instead of a traditional help page description.
+
+* `"title"` Title string.
+* `"xml"`: XML filepath.
+* `"xmlXbox"`: (Optional) Overrides the `"xml"` element when using a controller.
+
+```json
+{
+	"title": "Custom XML",
+	"xml": "Data/Menus/Prefabs/YourCustomHelpPage.xml",
+	"xmlXbox": "Data/Menus/Prefabs/YourCustomHelpPageXbox.xml"
+}
+```
+
+#### Custom Pastebin
+
+> **⚠️ Important:** Your mod must require [SUP NVSE](https://www.nexusmods.com/newvegas/mods/73160) for `Pastebin` type pages to display in the help menu.
+
+Display an string from a [Pastebin.com](Pastebin.com) paste as the help page description.
+
+* `"title"` Title string.
+* `"pastebin"`: [Pastebin.com](Pastebin.com) paste ID.
+* `"pastebinXbox"`: (Optional) Overrides the `"pastebin"` element when using a controller.
+
+```json
+{
+	"title": "Custom Pastebin",
+	"pastebin": "8MLszMxi",
+	"pastebinXbox": "8MLszMxi"
+}
+```
 
 ## Translations and Localization
 
