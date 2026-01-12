@@ -204,7 +204,7 @@ When the JSON is loaded, Modern Help Menu will find any string value starting wi
 
 To ensure your Modern Help Menu JSON is valid and works as expected, keep the following points in mind:
 
-* **Numeric Keys are Strings:** All keys in the `categories` and `entries` maps must be strings, even if they are numbers (e.g., use `"1"`, not `1`).
+* **Numeric Keys are Strings:** All keys in the `categories` and `pages` maps must be strings, even if they are numbers (e.g., use `"1"`, not `1`).
 * **Case Sensitivity:** The JSON parser is case-sensitive. Always match the casing shown in this guide.
 * **Path Separators:** When defining file paths in keys like `"saveFile"` or for requirements, it is safest to use forward slashes (`/`) (e.g., `"Config/MyMod.ini"`). While backslashes (`\`) may work, forward slashes are more universally compatible.
 
