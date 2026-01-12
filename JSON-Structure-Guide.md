@@ -170,8 +170,8 @@ To mark a string value in your JSON file as translatable, prefix it with a dolla
 Example: You want to translate your mod's help menu:
 
 ```json
-"listTitle": "$SectionName",
-"entries": {
+"title": "$SectionName",
+"pages": {
 	"0": {
 		"title": "$PageTitle",
 		"text": "$PageDescription"
@@ -220,8 +220,8 @@ Here is a complete example of a minimal, valid JSON file for a single help menu 
     ],
 	"categories": {
 		"0": {
-			"listTitle": "Custom Section",
-			"entries": {
+			"title": "Custom Section",
+			"pages": {
 				"0": {
 					"title": "Custom Page",
 					"text": "This is a custom help page description for keyboard and mouse users.",
